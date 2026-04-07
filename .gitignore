@@ -1,0 +1,69 @@
+# =========================
+# Python Virtual Environment
+# =========================
+venv/
+.env/
+.env.*
+
+# =========================
+# Python cache files
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Jupyter Notebook checkpoints
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor files
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Data files (generated)
+# =========================
+data/network_metrics.csv
+data/network_metrics_processed.csv
+
+# =========================
+# Elasticsearch / Docker volumes
+# =========================
+esdata/
+*.tar
+
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# Coverage / testing
+# =========================
+.coverage
+htmlcov/
+
+# =========================
+# Build / dist
+# =========================
+build/
+dist/
+*.egg-info/
